@@ -1,4 +1,4 @@
-[timscada-core](../README.md) > ["proxperty"](_proxperty_.md)
+[timscada-core](../README.md) > ["proxperty"](./proxperty.md)
 
 # External module: "proxperty"
 
@@ -6,8 +6,8 @@
 
 ### Functions
 
-* [make](_proxperty_.md#make)
-* [makeH](_proxperty_.md#makeh)
+* [make](./proxperty.md#make)
+* [makeH](./proxperty.md#makeh)
 
 ---
 

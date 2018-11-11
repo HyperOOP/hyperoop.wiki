@@ -1,37 +1,37 @@
-[timscada-core](../README.md) > ["hyperoop"](_hyperoop_.md) > [Actions](../classes/_hyperoop_.actions.md)
+[timscada-core](../README.md) > ["hyperoop"](./hyperoop.md) > [SubActions](./subactions.md)
 
-# Class: Actions
+# Class: SubActions
 
-Class of hyperoop top-level action
+Class of hyperoop sub-actions
 
 ## Type parameters
 #### S :  `any`
 ## Hierarchy
 
-**Actions**
+ [Actions](./hyperoop_actions.md)<`S`>
 
-↳  [SubActions](_hyperoop_.subactions.md)
+**↳ SubActions**
 
 ## Index
 
 ### Constructors
 
-* [constructor](_hyperoop_.actions.md#constructor)
+* [constructor](./subactions.md#constructor)
 
 ### Properties
 
-* [History](_hyperoop_.actions.md#history)
+* [History](./subactions.md#history)
 
 ### Accessors
 
-* [Remember](_hyperoop_.actions.md#remember)
-* [Renderer](_hyperoop_.actions.md#renderer)
-* [State](_hyperoop_.actions.md#state)
+* [Remember](./subactions.md#remember)
+* [Renderer](./subactions.md#renderer)
+* [State](./subactions.md#state)
 
 ### Methods
 
-* [init](_hyperoop_.actions.md#init)
-* [set](_hyperoop_.actions.md#set)
+* [init](./subactions.md#init)
+* [set](./subactions.md#set)
 
 ---
 
@@ -41,20 +41,22 @@ Class of hyperoop top-level action
 
 ###  constructor
 
-⊕ **new Actions**(start: *`S`*, hist?: * `number` &#124; `Hist`*): [Actions](_hyperoop_.actions.md)
+⊕ **new SubActions**(start: *`S`*, parent: *[ActionsParentI](./actionsparenti.md)*): [SubActions](./subactions.md)
 
-*Defined in [hyperoop.ts:70](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L70)*
+*Overrides [Actions](./hyperoop_actions.md).[constructor](./hyperoop_actions.md#constructor)*
 
-Construct an `Actions` object
+*Defined in [hyperoop.ts:129](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L129)*
+
+Constructs `SubActions` object inheriting `History` and `Renderer` from a parent. NOTE! If `SubActions` object created before first rendering then you will need to call it's `init` manually.
 
 **Parameters:**
 
-| Name | Type | Default value | Description |
-| ------ | ------ | ------ | ------ |
-| start | `S` | - |  state on start |
-| `Default value` hist |  `number` &#124; `Hist`|  null |  \`redoundo.Hist\` object implements redo/undo functionality |
+| Name | Type | Description |
+| ------ | ------ | ------ |
+| start | `S` |  state on start |
+| parent | [ActionsParentI](./actionsparenti.md) |  parent \`(Sub)Actions\` object. |
 
-**Returns:** [Actions](_hyperoop_.actions.md)
+**Returns:** [SubActions](./subactions.md)
 
 ___
 
@@ -65,6 +67,8 @@ ___
 ###  History
 
 **● History**: *`Hist`*
+
+*Inherited from [Actions](./hyperoop_actions.md).[History](./hyperoop_actions.md#history)*
 
 *Defined in [hyperoop.ts:70](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L70)*
 
@@ -80,6 +84,8 @@ ___
 
 getRemember(): `S`
 
+*Inherited from [Actions](./hyperoop_actions.md).[Remember](./hyperoop_actions.md#remember)*
+
 *Defined in [hyperoop.ts:65](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L65)*
 
 state object that remember previous states and has redo/undo functionality
@@ -91,13 +97,15 @@ ___
 
 ###  Renderer
 
-getRenderer(): [Renderer](_hyperoop_.actions.md#renderer)
+getRenderer(): [Renderer](./subactions.md#renderer)
+
+*Inherited from [Actions](./hyperoop_actions.md).[Renderer](./hyperoop_actions.md#renderer)*
 
 *Defined in [hyperoop.ts:67](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L67)*
 
 renderer that should be called for page re-rendering
 
-**Returns:** [Renderer](_hyperoop_.actions.md#renderer)
+**Returns:** [Renderer](./subactions.md#renderer)
 
 ___
 <a id="state"></a>
@@ -105,6 +113,8 @@ ___
 ###  State
 
 getState(): `S`
+
+*Inherited from [Actions](./hyperoop_actions.md).[State](./hyperoop_actions.md#state)*
 
 *Defined in [hyperoop.ts:63](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L63)*
 
@@ -120,7 +130,9 @@ ___
 
 ###  init
 
-▸ **init**(r: *[Renderer](_hyperoop_.actions.md#renderer)*): `void`
+▸ **init**(r: *[Renderer](./subactions.md#renderer)*): `void`
+
+*Inherited from [Actions](./hyperoop_actions.md).[init](./hyperoop_actions.md#init)*
 
 *Defined in [hyperoop.ts:120](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L120)*
 
@@ -130,7 +142,7 @@ Initialize `Actions` with new renderer
 
 | Name | Type | Description |
 | ------ | ------ | ------ |
-| r | [Renderer](_hyperoop_.actions.md#renderer) |   |
+| r | [Renderer](./subactions.md#renderer) |   |
 
 **Returns:** `void`
 
@@ -140,6 +152,8 @@ ___
 ###  set
 
 ▸ **set**(s: *`Partial`<`S`>*, remember?: *`boolean`*): `void`
+
+*Inherited from [Actions](./hyperoop_actions.md).[set](./hyperoop_actions.md#set)*
 
 *Defined in [hyperoop.ts:88](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L88)*
 
