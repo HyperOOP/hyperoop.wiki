@@ -1,4 +1,4 @@
-[timscada-core](../README.md) > ["hyperoop"](../modules/_hyperoop_.md) > [ActionsParentI](../interfaces/_hyperoop_.actionsparenti.md)
+[timscada-core](../README.md) > ["hyperoop"](_hyperoop_.md) > [ActionsParentI](../interfaces/_hyperoop_.actionsparenti.md)
 
 # Interface: ActionsParentI
 

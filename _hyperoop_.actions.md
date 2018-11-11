@@ -1,4 +1,4 @@
-[timscada-core](../README.md) > ["hyperoop"](../modules/_hyperoop_.md) > [Actions](../classes/_hyperoop_.actions.md)
+[timscada-core](../README.md) > ["hyperoop"](_hyperoop_.md) > [Actions](../classes/_hyperoop_.actions.md)
 
 # Class: Actions
 

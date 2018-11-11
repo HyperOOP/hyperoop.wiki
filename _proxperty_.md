@@ -1,4 +1,4 @@
-[timscada-core](../README.md) > ["proxperty"](../modules/_proxperty_.md)
+[timscada-core](../README.md) > ["proxperty"](_proxperty_.md)
 
 # External module: "proxperty"
 
