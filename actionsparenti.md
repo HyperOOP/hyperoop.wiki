@@ -1,4 +1,4 @@
-[timscada-core](../README.md) > ["hyperoop"](./hyperoop.md) > [ActionsParentI](./actionsparenti.md)
+[timscada-core](README) > ["hyperoop"](hyperoop) > [ActionsParentI](actionsparenti)
 
 # Interface: ActionsParentI
 
@@ -12,8 +12,8 @@ Interface of a parental `Actions`
 
 ### Properties
 
-* [History](./actionsparenti.md#history)
-* [Renderer](./actionsparenti.md#renderer)
+* [History](actionsparenti#history)
+* [Renderer](actionsparenti#renderer)
 
 ---
 
@@ -34,7 +34,7 @@ ___
 
 ###  Renderer
 
-**● Renderer**: *[Renderer](./actionsparenti.md#renderer)*
+**● Renderer**: *[Renderer](actionsparenti#renderer)*
 
 *Defined in [hyperoop.ts:50](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L50)*
 

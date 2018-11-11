@@ -61,8 +61,8 @@ ui.init(document.body, view);
 
 ### External modules
 
-* ["hyperoop"](./hyperoop.md)
-* ["proxperty"](./proxperty.md)
+* ["hyperoop"](hyperoop)
+* ["proxperty"](proxperty)
 
 ---
 

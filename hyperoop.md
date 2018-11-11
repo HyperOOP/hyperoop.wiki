@@ -1,35 +1,37 @@
+[timscada-core](README) > ["hyperoop"](hyperoop)
+
 # External module: "hyperoop"
 
 ## Index
 
 ### Classes
 
-* [Actions](./hyperoop_actions.md)
-* [SubActions](./subactions.md)
+* [Actions](hyperoop_actions)
+* [SubActions](subactions)
 
 ### Interfaces
 
-* [ActionsParentI](./actionsparenti.md)
+* [ActionsParentI](actionsparenti)
 
 ### Type aliases
 
-* [Renderer](./hyperoop.md#renderer)
-* [Spin](./hyperoop.md#spin)
-* [VNode](./hyperoop.md#vnode)
-* [View](./hyperoop.md#view)
+* [Renderer](hyperoop#renderer)
+* [Spin](hyperoop#spin)
+* [VNode](hyperoop#vnode)
+* [View](hyperoop#view)
 
 ### Variables
 
-* [h](./hyperoop.md#h)
+* [h](hyperoop#h)
 
 ### Functions
 
-* [init](./hyperoop.md#init)
-* [view](./hyperoop.md#view-1)
+* [init](hyperoop#init)
+* [view](hyperoop#view-1)
 
 ### Object literals
 
-* [renderer](./hyperoop.md#renderer-1)
+* [renderer](hyperoop#renderer-1)
 
 ---
 
@@ -82,7 +84,7 @@ ___
 
 ###  View
 
-**Ƭ View**: *`View`<[Spin](./hyperoop.md#spin), [Renderer](./hyperoop.md#renderer)>*
+**Ƭ View**: *`View`<[Spin](hyperoop#spin), [Renderer](hyperoop#renderer)>*
 
 *Defined in [hyperoop.ts:22](https://github.com/algebraic-brain/hyperoop/blob/70d54cf/src/hyperoop.ts#L22)*
 
@@ -139,7 +141,7 @@ Creates `View` object
 **Type parameters:**
 
 #### S :  `any`
-#### A :  [Actions](./hyperoop_actions.md)<`S`>
+#### A :  [Actions](hyperoop_actions)<`S`>
 **Parameters:**
 
 | Name | Type | Description |
