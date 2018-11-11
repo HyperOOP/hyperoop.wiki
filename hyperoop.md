@@ -1,4 +1,4 @@
-[timscada-core](Home) > ["hyperoop"](hyperoop)
+[hyperoop](Home) > ["hyperoop"](hyperoop)
 
 # External module: "hyperoop"
 

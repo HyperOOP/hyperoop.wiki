@@ -1,4 +1,4 @@
-[timscada-core](Home) > ["hyperoop"](hyperoop) > [Actions](hyperoop_actions)
+[hyperoop](Home) > ["hyperoop"](hyperoop) > [Actions](hyperoop_actions)
 
 # Class: Actions
 

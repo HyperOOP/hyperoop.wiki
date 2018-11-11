@@ -1,4 +1,4 @@
-[timscada-core](Home) > ["proxperty"](proxperty)
+[hyperoop](Home) > ["proxperty"](proxperty)
 
 # External module: "proxperty"
 
