@@ -1,5 +1,3 @@
-[timscada-core](../README.md) > ["hyperoop"](./hyperoop.md)
-
 # External module: "hyperoop"
 
 ## Index
