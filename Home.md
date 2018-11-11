@@ -56,13 +56,3 @@ const view = ui.view(counter, () => (
 
 ui.init(document.body, view);
 ```
-
-## Index
-
-### External modules
-
-* ["hyperoop"](hyperoop)
-* ["proxperty"](proxperty)
-
----
-
